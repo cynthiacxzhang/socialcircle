@@ -59,13 +59,15 @@
   if (!form) return;
   form.hidden = false;
 
+  function field(key, blank, msg) {
+    return { input: document.getElementById("plan-" + key), out: document.getElementById("out-" + key),
+      error: document.getElementById("plan-" + key + "-error"), blank: blank, msg: msg };
+  }
   var fields = [
-    { input: document.getElementById("plan-who"), out: document.getElementById("out-who"),
-      error: document.getElementById("plan-who-error"), blank: "person or service",
-      msg: "Add who you’ll contact, like a person or a service." },
-    { input: document.getElementById("plan-when"), out: document.getElementById("out-when"),
-      error: document.getElementById("plan-when-error"), blank: "day/time",
-      msg: "Add a day or time, like “Friday after class”." }
+    field("if", "situation or feeling", "Add a situation or feeling, like “feel overwhelmed at school”."),
+    field("who", "person or service", "Add who you’ll reach out to, like a person or a service."),
+    field("how", "how", "Add how you’ll contact them, like “sending a text”."),
+    field("when", "when", "Add when you’ll reach out, like “I have a quiet moment”.")
   ];
   var status = document.getElementById("plan-status");
   var sentence = form.querySelector(".plan-sentence");
@@ -82,7 +84,7 @@
     });
   }
 
-  fields.forEach(function (f) { f.input.addEventListener("input", render); });
+  fields.forEach(function (f) { f.input.addEventListener("input", function () { status.textContent = ""; render(); }); });
 
   form.addEventListener("submit", function (e) {
     e.preventDefault();
@@ -99,7 +101,7 @@
       }
     });
     if (firstInvalid) {
-      status.textContent = "Fill in both boxes first, then copy your plan.";
+      status.textContent = "Fill in all four boxes first, then copy your plan.";
       firstInvalid.focus();
       return;
     }

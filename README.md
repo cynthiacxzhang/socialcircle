@@ -5,9 +5,10 @@ A one-page static website for a University of Waterloo PSYCH 253 group project. 
 Plain HTML, CSS and a small amount of vanilla JavaScript. No build step, backend, tracking, cookies or storage.
 
 ```
-index.html          page content (all resource information lives here)
+index.html          main page: steps, support options, urgent help
+say.html            "What to say" page: starter messages + plan
 styles.css          styles; palette variables at the top (:root)
-script.js           copy buttons + optional plan form (progressive enhancement)
+script.js           copy buttons + optional plan form (say.html) (progressive enhancement)
 tools/make_qr.py    QR generator (internal utility, not part of the site)
 tools/requirements.txt
 ```
@@ -25,7 +26,7 @@ Open http://localhost:8000. Opening `index.html` directly also works, but copy b
 2. In the repository: **Settings → Pages → Build and deployment → Source: Deploy from a branch**, choose `main` and `/ (root)`, then save.
 3. After a minute the site is live at `https://cynthiacxzhang.github.io/psych253-the-social-circle/`. All paths are relative, so it works in that subdirectory.
 
-Any static host (Netlify Drop, Cloudflare Pages) also works: upload the folder as-is. Only `index.html`, `styles.css` and `script.js` need to be public.
+Any static host (Netlify Drop, Cloudflare Pages) also works: upload the folder as-is. Only `index.html`, `say.html`, `styles.css` and `script.js` need to be public.
 
 ## 3. Generate the QR code (after the final URL is known)
 
@@ -41,10 +42,11 @@ This writes `tools/qr-output/social-circle-qr.svg` (vector, preferred for print)
 
 ## 4. Editing resource information
 
-All teen-facing resource details are written directly in `index.html`:
+All teen-facing resource details are written directly in the HTML. The `#urgent` section and the `<footer>` appear on **both** `index.html` and `say.html`, so change them in both files.
 
-- **Kids Help Phone**: the `data-tone="service"` article in the "Choose who to contact" section, plus the third item in the `#urgent` section.
+- **Kids Help Phone**: the `data-tone="service"` article in the "Choose who to contact" section of `index.html`, plus the third item in the `#urgent` section.
 - **911 / 988**: the `#urgent` section.
+- **Starter messages and the plan**: `say.html`.
 - **Verification date and sources**: the `<footer>`. Update the "Resource information checked" date by hand **only after re-checking the official sites**, and update the table below at the same time.
 
 Colours and fonts: edit the variables at the top of `styles.css`. Each pastel has one fixed role (documented there) so the page stays consistent.

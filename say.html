@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What to say – The Social Circle</title>
+  <meta name="description" content="Starter messages to help you reach out for support, and a small plan you can make. For teens in Canada.">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        The Social Circle
+      </a>
+      <nav class="site-nav" aria-label="Pages">
+        <a href="index.html">Support options</a>
+        <a href="say.html" aria-current="page">What to say</a>
+        <a class="header-urgent" href="#urgent">Need help right now?</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Starter messages -->
+    <section class="section section-first" id="messages" aria-labelledby="messages-title">
+      <div class="wrap">
+        <h1 id="messages-title" class="page-title">Not sure what to say?</h1>
+        <p class="section-intro">Use one of these or write a message in your own words. You don’t need to explain everything at once. Start by letting someone know that you could use some support. Nothing is sent unless you send it.</p>
+
+        <div class="message" id="msg-school" data-tone="school">
+          <p class="message-label"><span class="dot" aria-hidden="true"></span>For school staff</p>
+          <blockquote class="message-text" id="text-school">I’ve been having a hard time and would like to talk to someone. How can I get started?</blockquote>
+          <button class="btn btn-quiet copy-btn" type="button" data-copy-target="text-school" hidden>Copy message</button>
+          <p class="status" role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="message" id="msg-service" data-tone="service">
+          <p class="message-label"><span class="dot" aria-hidden="true"></span>For a youth support service</p>
+          <blockquote class="message-text" id="text-service">Hi, this is my first time reaching out. I’ve been having a hard time and I’m not sure where to start.</blockquote>
+          <button class="btn btn-quiet copy-btn" type="button" data-copy-target="text-service" hidden>Copy message</button>
+          <p class="status" role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="message" id="msg-adult" data-tone="adult">
+          <p class="message-label"><span class="dot" aria-hidden="true"></span>For a trusted adult</p>
+          <blockquote class="message-text" id="text-adult">I don’t know exactly how to explain it, but I could use some support. Can we talk?</blockquote>
+          <button class="btn btn-quiet copy-btn" type="button" data-copy-target="text-adult" hidden>Copy message</button>
+          <p class="status" role="status" aria-live="polite"></p>
+        </div>
+
+        <p class="note">If the first person you reach out to isn’t available or isn’t able to provide the support you need, try another trusted person or support option.</p>
+      </div>
+    </section>
+
+    <!-- Optional plan -->
+    <section class="section" id="plan" aria-labelledby="plan-title">
+      <div class="wrap">
+        <h2 id="plan-title">Make your own plan <span class="optional">optional</span></h2>
+        <p class="section-intro">Sometimes we know we need support but keep putting off asking for it because we aren’t sure where to start. Making a plan ahead of time can make reaching out feel easier and more manageable.</p>
+
+        <noscript>
+          <ol class="plan-questions">
+            <li><strong>If:</strong> What situation or feeling might encourage you to seek support?</li>
+            <li><strong>Who:</strong> Who would you feel comfortable reaching out to?</li>
+            <li><strong>How:</strong> Would you contact them in person, by phone, through text or by email?</li>
+            <li><strong>When:</strong> When would you reach out?</li>
+          </ol>
+          <p class="plan-sentence">If I <span class="blank empty">situation or feeling</span>, then I will reach out to <span class="blank empty">person or service</span>, by <span class="blank empty">how</span>, when <span class="blank empty">when</span>.</p>
+          <p class="note">You can fill this in on paper or in your phone’s notes.</p>
+        </noscript>
+
+        <!-- Inputs have no name attributes and the form never submits, so nothing is added to the URL. -->
+        <form class="plan" id="plan-form" novalidate hidden>
+          <p class="plan-sentence" aria-live="polite">
+            If I <span id="out-if" class="blank empty">situation or feeling</span>,
+            then I will reach out to <span id="out-who" class="blank empty">person or service</span>,
+            by <span id="out-how" class="blank empty">how</span>,
+            when <span id="out-when" class="blank empty">when</span>.
+          </p>
+
+          <div class="fields">
+            <div class="field">
+              <label for="plan-if"><span class="field-tag">If</span> What situation or feeling might encourage you to seek support?</label>
+              <input id="plan-if" type="text" autocomplete="off" maxlength="100" aria-describedby="plan-if-hint plan-if-error">
+              <p class="hint" id="plan-if-hint">e.g. feel overwhelmed at school</p>
+              <p class="field-error" id="plan-if-error"></p>
+            </div>
+            <div class="field">
+              <label for="plan-who"><span class="field-tag">Who</span> Who would you feel comfortable reaching out to?</label>
+              <input id="plan-who" type="text" autocomplete="off" maxlength="80" aria-describedby="plan-who-hint plan-who-error">
+              <p class="hint" id="plan-who-hint">e.g. my school counsellor, my aunt</p>
+              <p class="field-error" id="plan-who-error"></p>
+            </div>
+            <div class="field">
+              <label for="plan-how"><span class="field-tag">How</span> Would you contact them in person, by phone, through text or by email?</label>
+              <input id="plan-how" type="text" autocomplete="off" maxlength="80" aria-describedby="plan-how-hint plan-how-error">
+              <p class="hint" id="plan-how-hint">e.g. visiting the guidance office, sending a text</p>
+              <p class="field-error" id="plan-how-error"></p>
+            </div>
+            <div class="field">
+              <label for="plan-when"><span class="field-tag">When</span> When would you reach out?</label>
+              <input id="plan-when" type="text" autocomplete="off" maxlength="80" aria-describedby="plan-when-hint plan-when-error">
+              <p class="hint" id="plan-when-hint">e.g. I have a quiet moment, lunch starts</p>
+              <p class="field-error" id="plan-when-error"></p>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button class="btn btn-primary" type="submit">Copy my plan</button>
+            <button class="btn btn-text" type="reset">Clear</button>
+          </div>
+          <p class="status" id="plan-status" role="status" aria-live="polite"></p>
+          <p class="note">What you type here isn’t saved or sent by this page.</p>
+        </form>
+
+        <div class="plan-examples">
+          <h3>Examples</h3>
+          <ul>
+            <li>If I feel overwhelmed at school, then I will reach out to my school counsellor by visiting the guidance office during lunch.</li>
+            <li>If I notice that I haven’t been feeling like myself lately, then I will reach out to a trusted adult by sending them a text after school.</li>
+            <li>If I need someone to talk to but don’t feel comfortable approaching someone I know, then I will contact a mental health support service through text when I have a quiet moment.</li>
+          </ul>
+        </div>
+
+        <p class="plan-closing">You can write your plan down, save it on your phone or simply keep it in mind. Your plan is yours, and you can change it whenever you need to. If you need support sooner, you don’t have to wait until your planned time. <a href="#urgent">See help right now</a>.</p>
+      </div>
+    </section>
+
+    <section class="section" id="back" aria-label="Back to support options">
+      <div class="wrap">
+        <p>Still deciding who to contact? <a href="index.html#choose">See support options</a>.</p>
+      </div>
+    </section>
+
+    <!-- Urgent support -->
+    <section class="section" id="urgent" aria-labelledby="urgent-title">
+      <div class="wrap">
+        <div class="urgent">
+          <h2 id="urgent-title">Need help right now?</h2>
+          <dl class="rows">
+            <div>
+              <dt>Emergency or in danger</dt>
+              <dd>If your safety is at risk, or you need police, firefighters or an ambulance, <a class="contact" href="tel:911">call 9-1-1</a> or go to your nearest emergency department.</dd>
+            </div>
+            <div>
+              <dt>Thinking about suicide</dt>
+              <dd><a class="contact" href="tel:988">Call 9-8-8</a> or <a class="contact" href="sms:988">text 9-8-8</a>, 24/7, anywhere in Canada, in English or French. This is also for you if you’re worried about someone else, or not sure whether what you’re feeling counts.</dd>
+            </div>
+            <div>
+              <dt>Talk to someone today</dt>
+              <dd>Kids Help Phone is available 24/7: <a class="contact" href="tel:+18006686868">call 1-800-668-6868</a> or <a class="contact" href="sms:686868">text CONNECT to 686868</a>.</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2>Sources and about this page</h2>
+      <ul class="sources">
+        <li><a href="https://kidshelpphone.ca/">Kids Help Phone</a> · kidshelpphone.ca</li>
+        <li><a href="https://988.ca/">9-8-8: Suicide Crisis Helpline</a> · 988.ca</li>
+      </ul>
+      <p><strong>Resource information checked: November 25, 2026.</strong> Services can change, so check their official websites for the latest details.</p>
+      <p>The Social Circle is an educational project created by students at the University of Waterloo (PSYCH 253). It points to existing support services. This website does not provide counselling, and it is not affiliated with or endorsed by the university, any school, or the services listed.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -13,11 +13,15 @@
 
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="#top">
+      <a class="brand" href="index.html">
         <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
         The Social Circle
       </a>
-      <a class="header-urgent" href="#urgent">Need help right now?</a>
+      <nav class="site-nav" aria-label="Pages">
+        <a href="index.html" aria-current="page">Support options</a>
+        <a href="say.html">What to say</a>
+        <a class="header-urgent" href="#urgent">Need help right now?</a>
+      </nav>
     </div>
   </header>
 
@@ -58,7 +62,7 @@
                 <ol>
                   <li>Ask the school office: “How do I talk to guidance or student support?”</li>
                   <li>Or tell a teacher you trust that you’d like to see a counsellor.</li>
-                  <li>Use the <a href="#msg-school">starter message for school staff</a>, out loud or in a message.</li>
+                  <li>Use the <a href="say.html#msg-school">starter message for school staff</a>, out loud or in a message.</li>
                 </ol>
               </dd>
             </div>
@@ -126,7 +130,7 @@
                 <ol>
                   <li>Pick one person you feel comfortable with.</li>
                   <li>Find a calm moment, or send a message asking to talk.</li>
-                  <li>Use the <a href="#msg-adult">starter message for a trusted adult</a>.</li>
+                  <li>Use the <a href="say.html#msg-adult">starter message for a trusted adult</a>.</li>
                 </ol>
               </dd>
             </div>
@@ -143,76 +147,14 @@
       </div>
     </section>
 
-    <!-- Starter messages -->
+    <!-- Link to the "What to say" page -->
     <section class="section" id="messages" aria-labelledby="messages-title">
       <div class="wrap">
-        <h2 id="messages-title">Not sure what to say?</h2>
-        <p class="section-intro">Use these as they are, change them, or read them out loud. Nothing is sent unless you send it.</p>
-
-        <div class="message" id="msg-school" data-tone="school">
-          <p class="message-label"><span class="dot" aria-hidden="true"></span>For school staff</p>
-          <blockquote class="message-text" id="text-school">I’ve been having a hard time and would like to talk to someone. How can I get started?</blockquote>
-          <button class="btn btn-quiet copy-btn" type="button" data-copy-target="text-school" hidden>Copy message</button>
-          <p class="status" role="status" aria-live="polite"></p>
-        </div>
-
-        <div class="message" id="msg-service" data-tone="service">
-          <p class="message-label"><span class="dot" aria-hidden="true"></span>For a youth support service</p>
-          <blockquote class="message-text" id="text-service">Hi, this is my first time reaching out. I’ve been having a hard time and I’m not sure where to start.</blockquote>
-          <button class="btn btn-quiet copy-btn" type="button" data-copy-target="text-service" hidden>Copy message</button>
-          <p class="status" role="status" aria-live="polite"></p>
-        </div>
-
-        <div class="message" id="msg-adult" data-tone="adult">
-          <p class="message-label"><span class="dot" aria-hidden="true"></span>For a trusted adult</p>
-          <blockquote class="message-text" id="text-adult">I don’t know exactly how to explain it, but I could use some support. Can we talk?</blockquote>
-          <button class="btn btn-quiet copy-btn" type="button" data-copy-target="text-adult" hidden>Copy message</button>
-          <p class="status" role="status" aria-live="polite"></p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Optional plan -->
-    <section class="section" id="plan" aria-labelledby="plan-title">
-      <div class="wrap">
-        <h2 id="plan-title">Make a small plan <span class="optional">optional</span></h2>
-        <p class="section-intro">Deciding who and when ahead of time can make the first step easier.</p>
-
-        <noscript>
-          <p class="plan-sentence">If I decide I need support, I will contact <span class="blank">person or service</span> by <span class="blank">day/time</span>.</p>
-          <p class="note">You can fill this in on paper or in your phone’s notes.</p>
-        </noscript>
-
-        <!-- Inputs have no name attributes and the form never submits, so nothing is added to the URL. -->
-        <form class="plan" id="plan-form" novalidate hidden>
-          <p class="plan-sentence" aria-live="polite">
-            If I decide I need support, I will contact
-            <span id="out-who" class="blank empty">person or service</span>
-            by <span id="out-when" class="blank empty">day/time</span>.
-          </p>
-
-          <div class="fields">
-            <div class="field">
-              <label for="plan-who">Who will you contact?</label>
-              <input id="plan-who" type="text" autocomplete="off" maxlength="80" aria-describedby="plan-who-hint plan-who-error">
-              <p class="hint" id="plan-who-hint">e.g. my school counsellor, Kids Help Phone, my aunt</p>
-              <p class="field-error" id="plan-who-error"></p>
-            </div>
-            <div class="field">
-              <label for="plan-when">By when?</label>
-              <input id="plan-when" type="text" autocomplete="off" maxlength="60" aria-describedby="plan-when-hint plan-when-error">
-              <p class="hint" id="plan-when-hint">e.g. Friday after class, this weekend</p>
-              <p class="field-error" id="plan-when-error"></p>
-            </div>
-          </div>
-
-          <div class="actions">
-            <button class="btn btn-primary" type="submit">Copy my plan</button>
-            <button class="btn btn-text" type="reset">Clear</button>
-          </div>
-          <p class="status" id="plan-status" role="status" aria-live="polite"></p>
-          <p class="note">What you type here isn’t saved or sent by this page.</p>
-        </form>
+        <a class="big-link" href="say.html">
+          <h2 id="messages-title">Not sure what to say?</h2>
+          <span class="big-link-text">Get starter messages you can copy, and make a small plan for reaching out.</span>
+          <span class="big-link-arrow" aria-hidden="true">→</span>
+        </a>
       </div>
     </section>
 
