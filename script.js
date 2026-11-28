@@ -54,6 +54,18 @@
     });
   });
 
+  // Examples popup: close it when its link is used. Hide the button where popovers aren't supported (the examples then show inline).
+  var pop = document.getElementById("plan-examples");
+  if (pop) {
+    if (typeof pop.showPopover === "function") {
+      pop.querySelectorAll("a").forEach(function (a) {
+        a.addEventListener("click", function () { pop.hidePopover(); });
+      });
+    } else {
+      document.querySelectorAll("[popovertarget]").forEach(function (b) { b.hidden = true; });
+    }
+  }
+
   // Optional plan
   var form = document.getElementById("plan-form");
   if (!form) return;

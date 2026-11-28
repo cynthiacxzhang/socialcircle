@@ -63,12 +63,28 @@
         <h2 id="plan-title">Make your own plan <span class="optional">optional</span></h2>
         <p class="section-intro">Sometimes we know we need support but keep putting off asking for it because we aren’t sure where to start. Making a plan ahead of time can make reaching out feel easier and more manageable.</p>
 
+        <button class="btn btn-quiet examples-btn" type="button" popovertarget="plan-examples">See examples</button>
+
+        <div class="examples-pop" id="plan-examples" popover role="dialog" aria-labelledby="plan-examples-title">
+          <div class="examples-head">
+            <h3 id="plan-examples-title">Examples</h3>
+            <button class="examples-close" type="button" popovertarget="plan-examples" popovertargetaction="hide" aria-label="Close examples">×</button>
+          </div>
+          <ul>
+            <li>If I feel overwhelmed at school, then I will reach out to my school counsellor by visiting the guidance office during lunch.</li>
+            <li>If I notice that I haven’t been feeling like myself lately, then I will reach out to a trusted adult by sending them a text after school.</li>
+            <li>If I need someone to talk to but don’t feel comfortable approaching someone I know, then I will contact a mental health support service through text when I have a quiet moment.</li>
+          </ul>
+          <p class="examples-closing">You can write your plan down, save it on your phone or simply keep it in mind. Your plan is yours, and you can change it whenever you need to. If you need support sooner, you don’t have to wait until your planned time. <a href="#urgent">See help right now</a>.</p>
+        </div>
+
+
         <noscript>
           <ol class="plan-questions">
-            <li><strong>If:</strong> What situation or feeling might encourage you to seek support?</li>
-            <li><strong>Who:</strong> Who would you feel comfortable reaching out to?</li>
-            <li><strong>How:</strong> Would you contact them in person, by phone, through text or by email?</li>
-            <li><strong>When:</strong> When would you reach out?</li>
+            <li>What situation or feeling might encourage you to seek support?</li>
+            <li>Who would you feel comfortable reaching out to?</li>
+            <li>Would you contact them in person, by phone, through text or by email?</li>
+            <li>When would you reach out?</li>
           </ol>
           <p class="plan-sentence">If I <span class="blank empty">situation or feeling</span>, then I will reach out to <span class="blank empty">person or service</span>, by <span class="blank empty">how</span>, when <span class="blank empty">when</span>.</p>
           <p class="note">You can fill this in on paper or in your phone’s notes.</p>
@@ -85,25 +101,25 @@
 
           <div class="fields">
             <div class="field">
-              <label for="plan-if"><span class="field-tag">If</span> What situation or feeling might encourage you to seek support?</label>
+              <label for="plan-if">What situation or feeling might encourage you to seek support?</label>
               <input id="plan-if" type="text" autocomplete="off" maxlength="100" aria-describedby="plan-if-hint plan-if-error">
               <p class="hint" id="plan-if-hint">e.g. feel overwhelmed at school</p>
               <p class="field-error" id="plan-if-error"></p>
             </div>
             <div class="field">
-              <label for="plan-who"><span class="field-tag">Who</span> Who would you feel comfortable reaching out to?</label>
+              <label for="plan-who">Who would you feel comfortable reaching out to?</label>
               <input id="plan-who" type="text" autocomplete="off" maxlength="80" aria-describedby="plan-who-hint plan-who-error">
               <p class="hint" id="plan-who-hint">e.g. my school counsellor, my aunt</p>
               <p class="field-error" id="plan-who-error"></p>
             </div>
             <div class="field">
-              <label for="plan-how"><span class="field-tag">How</span> Would you contact them in person, by phone, through text or by email?</label>
+              <label for="plan-how">Would you contact them in person, by phone, through text or by email?</label>
               <input id="plan-how" type="text" autocomplete="off" maxlength="80" aria-describedby="plan-how-hint plan-how-error">
               <p class="hint" id="plan-how-hint">e.g. visiting the guidance office, sending a text</p>
               <p class="field-error" id="plan-how-error"></p>
             </div>
             <div class="field">
-              <label for="plan-when"><span class="field-tag">When</span> When would you reach out?</label>
+              <label for="plan-when">When would you reach out?</label>
               <input id="plan-when" type="text" autocomplete="off" maxlength="80" aria-describedby="plan-when-hint plan-when-error">
               <p class="hint" id="plan-when-hint">e.g. I have a quiet moment, lunch starts</p>
               <p class="field-error" id="plan-when-error"></p>
@@ -117,17 +133,6 @@
           <p class="status" id="plan-status" role="status" aria-live="polite"></p>
           <p class="note">What you type here isn’t saved or sent by this page.</p>
         </form>
-
-        <div class="plan-examples">
-          <h3>Examples</h3>
-          <ul>
-            <li>If I feel overwhelmed at school, then I will reach out to my school counsellor by visiting the guidance office during lunch.</li>
-            <li>If I notice that I haven’t been feeling like myself lately, then I will reach out to a trusted adult by sending them a text after school.</li>
-            <li>If I need someone to talk to but don’t feel comfortable approaching someone I know, then I will contact a mental health support service through text when I have a quiet moment.</li>
-          </ul>
-        </div>
-
-        <p class="plan-closing">You can write your plan down, save it on your phone or simply keep it in mind. Your plan is yours, and you can change it whenever you need to. If you need support sooner, you don’t have to wait until your planned time. <a href="#urgent">See help right now</a>.</p>
       </div>
     </section>
 
