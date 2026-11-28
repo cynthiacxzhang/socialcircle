@@ -24,7 +24,7 @@ Open http://localhost:8000. Opening `index.html` directly also works, but copy b
 
 1. Push this repository to GitHub.
 2. In the repository: **Settings → Pages → Build and deployment → Source: Deploy from a branch**, choose `main` and `/ (root)`, then save.
-3. After a minute the site is live at `https://cynthiacxzhang.github.io/psych253-the-social-circle/`. All paths are relative, so it works in that subdirectory.
+3. After a minute the site is live at `https://cynthiacxzhang.github.io/socialcircle/`. All paths are relative, so it works in that subdirectory.
 
 Any static host (Netlify Drop, Cloudflare Pages) also works: upload the folder as-is. Only `index.html`, `say.html`, `styles.css` and `script.js` need to be public.
 
@@ -35,7 +35,7 @@ Only run this with the **final deployed HTTPS URL**. The script refuses `http://
 ```sh
 python3 -m venv .venv
 .venv/bin/pip install -r tools/requirements.txt
-.venv/bin/python tools/make_qr.py https://cynthiacxzhang.github.io/psych253-the-social-circle/
+.venv/bin/python tools/make_qr.py https://cynthiacxzhang.github.io/socialcircle/
 ```
 
 This writes `tools/qr-output/social-circle-qr.svg` (vector, preferred for print) and `social-circle-qr.png` (600 dpi). The output is plain black on white with the standard 4-module quiet zone. Don't recolour it, add a logo or crop the white border. Print the URL as text beside the code, then test-scan a **printed** copy with a few different phones (iPhone and Android) before printing in bulk.

@@ -98,12 +98,12 @@ a:hover { text-decoration-color: var(--ink); }
 .brand-mark i:nth-child(2) { background: var(--lavender); }
 .brand-mark i:nth-child(3) { background: var(--mint); }
 .header-urgent { font-size: 0.95rem; font-weight: 600; min-height: 44px; display: inline-flex; align-items: center; text-decoration-color: var(--pink); }
-.site-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.25rem; }
+.site-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.75rem; }
 .site-nav a { font-size: 0.95rem; font-weight: 600; min-height: 44px; display: inline-flex; align-items: center; text-decoration-color: transparent; }
 .site-nav a:hover { text-decoration-color: var(--lavender); }
 .site-nav a[aria-current="page"] { text-decoration-color: var(--lavender); }
 .site-nav a.header-urgent { text-decoration-color: var(--pink); }
-@media (max-width: 30rem) { .header-inner { padding-bottom: 0.25rem; } .site-nav { gap: 0 1rem; } }
+@media (max-width: 30rem) { .header-inner { padding-bottom: 0.25rem; } .site-nav { gap: 0 1.5rem; } }
 
 /* Big link to the "What to say" page */
 .big-link {
